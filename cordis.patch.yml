@@ -1,0 +1,8 @@
+# Bundle patch consumed by DSH when this package is added to a profile.
+# "enabled" is the only persisted setting; the button toggles it through
+# DSH's config editor, so the choice survives DSH restarts.
+- insert:
+    - id: dsh-deepseek-offpeak
+      name: dsh-deepseek-offpeak
+      config:
+        enabled: false
